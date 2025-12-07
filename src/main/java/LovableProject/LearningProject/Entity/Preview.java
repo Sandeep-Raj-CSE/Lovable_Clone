@@ -1,6 +1,7 @@
 package LovableProject.LearningProject.Entity;
 
 import LovableProject.LearningProject.Enum.PreviewStatus;
+import jakarta.persistence.Entity;
 import lombok.AccessLevel;
 import lombok.Getter;
 import lombok.Setter;
@@ -11,6 +12,7 @@ import java.time.Instant;
 @Getter
 @Setter
 @FieldDefaults(level = AccessLevel.PRIVATE)
+@Entity
 public class Preview {
 
     Long id;
